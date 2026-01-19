@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    width: 1350px;
+    height: 900px;
+}
+
+.container {
+    width: 100%;
+    height: 900px;
+    background:white;
+}
+
+.header {
+    text-align: center;
+    padding: 10px 0;
+    margin: 50px 30px;
+    line-height: 2.5rem;
+}
+
+.section {
+   margin-top: 50px;
+    background-color: whitesmoke;
+    justify-content: center;
+    align-items: center;
+}
+
+.list-area {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    margin-left: 350px;
+}
+
+.list-area h2 {
+    font-size: 22px;
+    word-spacing: 1.0px;
+    margin-top: 60px;
+}
+
+.list-area p, li {
+    font-size: 16px;
+    line-height: 2.0rem;
+
+}
+
+.list-areas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    justify-content: center;
+    margin-left: 350px;
+}
+
+.list-areas h2 {
+    font-size: 22px;
+    word-spacing: 1.0px;
+    margin-top: 30px;
+}
+
+.list-areas p, li {
+    font-size: 16px;
+    line-height: 2.0rem;
+
+}
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: #ccc;
+  margin: 1rem 1rem;
+}
+
+@media (max-width: 1024px) {
+    body {
+        width: 100%;
+        height: auto;
+    }
+
+    .list-area, .list-areas {
+        margin-left: 80px;
+    }
+}
+
+@media (max-width: 412px) {
+    .header p {
+       align-items: center;
+       font-size: 18px;
+    }
+    
+    .list-area, .list-areas {
+        margin-left: 20px;
+        padding: 10px;
+    }
+}
